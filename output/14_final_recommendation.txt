@@ -1,0 +1,16 @@
+FINAL STATAPULT RECOMMENDATION | DESIGN A
+Target: 20.0 inches
+Treatment: c (A=-1, B=-1, C=+1)
+Stop angle pin: #1
+Tension pin: #3
+Projectile type: Dimpled
+Controlled settings: hook pin #5; pull the arm back until it touches the base.
+Observed launches: 20, 18, 18, 20 inches
+Observed mean: 19.00 inches; SD: 1.15 inches; range: 18.00 to 20.00 inches
+Mean bias from target: -1.00 inches; observed target RMSE: 1.41 inches
+Predicted block-averaged mean: 19.00 inches (95% CI 15.83 to 22.17)
+Model-based best treatment: c (model target RMSE 3.60 inches)
+Observed and model-based rankings agree on the best treatment.
+For single-launch 95% prediction intervals by observed block, see output/11_predictions_by_treatment_and_block.csv.
+Only four launches per setting; use confirmation launches if possible. No prediction for an entirely new block is claimed.
+All intervals are pointwise, not adjusted for selecting the best of eight treatments.
