@@ -263,10 +263,7 @@ The reported analysis was successfully executed using R 4.6.1, readxl 1.6.0, and
 
 [Analysis script](code/statapult_analysis.R) | [Complete analysis report and session information](output/15_analysis_report.txt)
 
-## 12. Project presentation video
-
-**Presentation video:** ADD VIDEO SHARING LINK HERE BEFORE SUBMISSION.
 
 ## 13. Acknowledgement of assistance
 
-ChatGPT (OpenAI) assisted with developing and troubleshooting the R analysis script, setting up the GitHub/RStudio workflow, interpreting the actual R results, and drafting this analytical README. The analysis was executed in RStudio using the group's recorded experimental data. The group should verify the final analysis and complete any additional acknowledgement, citation, or chat-log documentation required by the course's AI policy.
+ChatGPT (OpenAI) assisted with developing and troubleshooting the R analysis script, setting up the GitHub/RStudio workflow, interpreting the actual R results, and drafting this analytical README. The analysis was executed in RStudio using our recorded experimental data. 
