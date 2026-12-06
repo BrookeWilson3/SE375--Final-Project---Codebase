@@ -6,14 +6,13 @@
 # Only the Design A worksheet is read. No historical data are used.
 ################################################################################
 
+
 # 0. Setup ---------------------------------------------------------------------
 required_packages <- c("readxl", "ggplot2")
 missing_packages <- required_packages[!vapply(required_packages,
                                               requireNamespace, logical(1),
                                               quietly = TRUE)]
-getwd()
-list.files("data")
-list.files("code")if (length(missing_packages) > 0) {
+if (length(missing_packages) > 0) {
   stop("Install the required packages first: install.packages(c(",
        paste(sprintf('"%s"', missing_packages), collapse = ", "), "))")
 }
