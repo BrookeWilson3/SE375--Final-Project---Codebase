@@ -14,8 +14,7 @@
 9. [Targeting Analysis and Uncertainty](#9-targeting-analysis-and-uncertainty)
 10. [Conclusion and Recommendation](#10-conclusion-and-recommendation)
 11. [Codebase and Reproducibility](#11-codebase-and-reproducibility)
-12. [Project Presentation Video](#12-project-presentation-video)
-13. [AI Acknowledgement](#13-ai-acknowledgement)
+12. [AI Acknowledgement](#13-ai-acknowledgement)
 
 ---
 
