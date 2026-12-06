@@ -403,6 +403,40 @@ rmse_plot <- ggplot(ranking, aes(treatment_label, target_rmse, fill = rank == 1)
                       y = "Observed RMSE from 20 inches (lower is better)") + plot_theme
 save_plot(rmse_plot, "08_target_rmse_ranking.png", width = 10, height = 6)
 
+################################################################################
+# Lesson 28 Targeting Experiment Results
+################################################################################
+
+targeting_shots <- c(21, 21, 21)
+target <- 20
+
+n <- length(targeting_shots)
+shot_mean <- mean(targeting_shots)
+shot_sd <- sd(targeting_shots)
+
+t_critical <- qt(0.975, df = n - 1)
+margin_error <- t_critical * shot_sd / sqrt(n)
+
+targeting_results <- data.frame(
+  sample_size = n,
+  mean_distance = shot_mean,
+  distance_from_target = abs(shot_mean - target),
+  standard_deviation = shot_sd,
+  target_rmse = sqrt(mean((targeting_shots - target)^2)),
+  t_critical = t_critical,
+  margin_of_error = margin_error,
+  CI_lower = shot_mean - margin_error,
+  CI_upper = shot_mean + margin_error,
+  CI_width = 2 * margin_error
+)
+
+print(targeting_results)
+
+write.csv(
+  targeting_results,
+  "output/16_lesson28_targeting_results.csv",
+  row.names = FALSE
+)
 # 7. Print and save final decision and statistical output ------------------------
 recommendation <- c(
   "FINAL STATAPULT RECOMMENDATION | DESIGN A",
