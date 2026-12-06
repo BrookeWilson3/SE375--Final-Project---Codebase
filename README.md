@@ -241,29 +241,6 @@ Repository/
 └── README.md
 ```
 
-To reproduce the analysis:
-
-1. Clone or download this GitHub repository.
-2. Open the repository's RStudio project file, or set the R working directory to the repository root.
-3. Install the required packages if they are not already installed:
-
-   ```r
-   install.packages(c("readxl", "ggplot2"))
-   ```
-
-4. Run the complete script from the repository root:
-
-   ```r
-   source("code/statapult_analysis.R")
-   ```
-
-5. Review the regenerated files in `output/`. All eight PNG figures and the statistical tables and reports are saved automatically.
-
-The reported analysis was successfully executed using R 4.6.1, readxl 1.6.0, and ggplot2 4.0.3 on Windows. The script records session information in the complete analysis report.
-
-[Analysis script](code/statapult_analysis.R) | [Complete analysis report and session information](output/15_analysis_report.txt)
-
-
 ## 13. Acknowledgement of assistance
 
 ChatGPT (OpenAI) assisted with developing and troubleshooting the R analysis script, setting up the GitHub/RStudio workflow, interpreting the actual R results, and drafting this analytical README. The analysis was executed in RStudio using our recorded experimental data. 
